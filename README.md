@@ -3,9 +3,9 @@ A script for generating diverse unfolded protein conformations for protein foldi
 
 # usage
 
-`mamba env create --name unfold-protein -c conda-forge openmm pdbfixer biopython`
-`mamba activate unfold-protein`
-`pip install PeptideBuilder`
+`mamba env create --name unfold-protein -c conda-forge openmm pdbfixer biopython`  
+`mamba activate unfold-protein`  
+`pip install PeptideBuilder`  
 
 ```python
 python run.py \
